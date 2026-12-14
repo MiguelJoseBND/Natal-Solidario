@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natal Solidário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="cabecalho">
+    <a class="logo" href="#inicio">✳ Natal<span>Solidário</span></a>
+
+    <button class="botao-menu" id="botaoMenu">☰</button>
+
+    <nav class="menu" id="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#programacao">Programação</a>
+      <a href="#previsao">Previsão</a>
+      <a href="#doacoes">Doações</a>
+      <a href="#noticias">Novidades</a>
+    </nav>
+
+    <div class="cabecalho-botoes">
+      <button class="botao botao-borda" onclick="abrirModal('modalLogin')">Entrar</button>
+      <a class="botao botao-vermelho" href="#voluntario">Quero ajudar</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= INÍCIO ================= -->
+    <section class="inicio" id="inicio">
+      <div class="inicio-texto">
+        <p class="etiqueta">CAMPANHA DE NATAL • SOLIDARIEDADE EM AÇÃO</p>
+        <h1>O melhor presente é <em>fazer o bem.</em></h1>
+        <p>Uma corrente de cuidado pode transformar o fim de ano de muitas famílias. Participe, doe, compartilhe e faça parte dessa história.</p>
+        <a class="botao botao-claro" href="#voluntario">Seja voluntário</a>
+        <a class="link-simples" href="#programacao">Conheça o evento ↓</a>
+      </div>
+
+      <!-- desenho feito só com CSS -->
+      <div class="inicio-desenho">
+        <div class="presente presente-vermelho"><div class="fita"></div></div>
+        <div class="presente presente-dourado"><div class="fita"></div></div>
+        <div class="frase-destaque">♡ <b>Pequenos gestos,</b> grandes mudanças.</div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="secao" id="sobre">
+      <p class="etiqueta etiqueta-vermelha">NOSSA CAUSA</p>
+      <h2>O Natal fica mais especial quando <em>ninguém fica de fora.</em></h2>
+      <p class="texto-grande">O Natal Solidário é uma campanha comunitária que conecta pessoas dispostas a ajudar com famílias que precisam de apoio.</p>
+      <p>Por meio de doações, voluntariado e atividades abertas ao público, buscamos incentivar a união, a empatia e a participação social.</p>
+
+      <div class="cartoes">
+        <div class="cartao">
+          <span class="icone">♡</span>
+          <h3>Solidariedade</h3>
+          <p>Transformar boas intenções em atitudes que ajudam pessoas.</p>
+        </div>
+        <div class="cartao">
+          <span class="icone">✳</span>
+          <h3>Comunidade</h3>
+          <p>Reunir moradores, voluntários e parceiros em uma só causa.</p>
+        </div>
+        <div class="cartao">
+          <span class="icone">☼</span>
+          <h3>Esperança</h3>
+          <p>Levar acolhimento e momentos especiais a quem mais precisa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAMAÇÃO ================= -->
+    <section class="secao secao-verde" id="programacao">
+      <p class="etiqueta">AGENDA DO EVENTO</p>
+      <h2>Um dia para <em>compartilhar.</em></h2>
+      <p>Programação de exemplo para o dia <b>20 de dezembro</b>.</p>
+
+      <div class="programacao">
+        <div class="horario">
+          <span class="hora">09:00</span>
+          <div><b>Abertura e recepção</b><p>Boas-vindas aos participantes e apresentação da campanha.</p></div>
+        </div>
+        <div class="horario">
+          <span class="hora">10:00</span>
+          <div><b>Recebimento de doações</b><p>Organização de alimentos, brinquedos e itens de higiene.</p></div>
+        </div>
+        <div class="horario">
+          <span class="hora">14:00</span>
+          <div><b>Atividades comunitárias</b><p>Dinâmicas, música e atividades para toda a família.</p></div>
+        </div>
+        <div class="horario">
+          <span class="hora">16:00</span>
+          <div><b>Encerramento solidário</b><p>Agradecimentos e divulgação dos resultados da campanha.</p></div>
+        </div>
+      </div>
+
+      <p class="aviso">A data e os horários acima são apenas exemplos.</p>
+    </section>
+
+    <!-- ================= PREVISÃO DO TEMPO ================= -->
+    <section class="secao secao-bege" id="previsao">
+      <div class="previsao">
+        <div>
+          <p class="etiqueta etiqueta-vermelha">CLIMA</p>
+          <h2>O clima também faz parte do <em>planejamento.</em></h2>
+          <p>Veja como deve estar o tempo em Pinheiral no dia do evento e se prepare para as atividades.</p>
+        </div>
+
+        <div class="caixa-tempo">
+          <p class="caixa-tempo-titulo">PREVISÃO PARA O DIA 20/12</p>
+          <div class="tempo-principal">
+            <span class="tempo-icone">☁</span>
+            <div>
+              <strong>29°C • Parcialmente nublado</strong>
+              <small>Sensação 31°C · Umidade 70% · Vento 12 km/h</small>
+            </div>
+          </div>
+          <p class="caixa-tempo-local">PINHEIRAL, RJ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOAÇÕES ================= -->
+    <section class="secao" id="doacoes">
+      <p class="etiqueta etiqueta-vermelha">COMO AJUDAR</p>
+      <h2>Toda contribuição tem <em>valor.</em></h2>
+      <p>Escolha a forma de ajudar que estiver ao seu alcance.</p>
+
+      <div class="cartoes">
+        <div class="cartao">
+          <span class="icone">▤</span>
+          <h3>Alimentos</h3>
+          <p>Alimentos não perecíveis, dentro do prazo de validade e em embalagens fechadas.</p>
+          <span class="tag">CESTAS BÁSICAS</span>
+        </div>
+        <div class="cartao cartao-destaque">
+          <span class="icone">☆</span>
+          <h3>Brinquedos</h3>
+          <p>Brinquedos novos ou em bom estado para tornar o Natal das crianças mais alegre.</p>
+          <span class="tag">INFÂNCIA</span>
+        </div>
+        <div class="cartao">
+          <span class="icone">＋</span>
+          <h3>Higiene</h3>
+          <p>Itens essenciais de higiene pessoal para apoiar o cuidado diário das famílias.</p>
+          <span class="tag">CUIDADO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NOTÍCIAS ================= -->
+    <section class="secao secao-bege" id="noticias">
+      <p class="etiqueta etiqueta-vermelha">ACOMPANHE</p>
+      <h2>Espalhe a <em>notícia.</em></h2>
+
+      <div class="noticias">
+        <div class="noticia">
+          <div class="noticia-imagem verde">✳</div>
+          <p class="tag">COMUNIDADE • INFORMAÇÃO</p>
+          <h3>Campanha aberta para novos voluntários</h3>
+          <p>Moradores interessados podem preencher o cadastro disponível nesta página.</p>
+        </div>
+        <div class="noticia">
+          <div class="noticia-imagem vermelho">♡</div>
+          <p class="tag">ARRECADAÇÃO • NATAL</p>
+          <h3>Doações que aproximam pessoas</h3>
+          <p>Alimentos, brinquedos e produtos de higiene são exemplos de contribuições úteis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CADASTRO DE VOLUNTÁRIO ================= -->
+    <section class="secao secao-verde" id="voluntario">
+      <div class="duas-colunas">
+        <div>
+          <p class="etiqueta">FAÇA PARTE</p>
+          <h2>Seu tempo pode ser o melhor <em>presente.</em></h2>
+          <p>Preencha o formulário para participar como voluntário. A equipe poderá entrar em contato para confirmar os detalhes.</p>
+          <p class="citacao">“A solidariedade é feita de atitudes simples.”</p>
+        </div>
+
+        <form class="formulario" id="formulario" novalidate>
+          <h3>Cadastro de voluntário</h3>
+
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" placeholder="Digite seu nome">
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com">
+
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+
+          <label for="interesse">Como deseja ajudar?</label>
+          <select id="interesse">
+            <option value="">Selecione uma opção</option>
+            <option>Organização do evento</option>
+            <option>Recebimento de doações</option>
+            <option>Atividades com crianças</option>
+            <option>Divulgação da campanha</option>
+            <option>Outra atividade</option>
+          </select>
+
+          <label class="autorizacao">
+            <input type="checkbox" id="autorizo">
+            Autorizo o uso dos dados informados para contato sobre esta atividade.
+          </label>
+
+          <button type="submit" class="botao botao-vermelho botao-largo">Enviar cadastro</button>
+          <p class="mensagem" id="mensagemForm"></p>
+          <small>Projeto acadêmico: os dados ficam salvos só neste navegador.</small>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <p>✳ Natal Solidário — uma iniciativa de solidariedade e participação comunitária.</p>
+    <p>© 2026 • Projeto acadêmico • <a href="#inicio">Voltar ao topo ↑</a></p>
+  </footer>
+
+  <!-- ================= JANELA DE LOGIN ================= -->
+  <div class="fundo-modal" id="modalLogin">
+    <div class="modal">
+      <button class="fechar" onclick="fecharModal('modalLogin')">×</button>
+      <h2>Acesso do organizador</h2>
+      <p>Entre para ver os cadastros salvos neste navegador.</p>
+
+      <form id="formLogin" novalidate>
+        <label for="usuario">Usuário</label>
+        <input type="text" id="usuario" placeholder="organizador">
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Sua senha">
+
+        <button type="submit" class="botao botao-vermelho botao-largo">Entrar</button>
+        <p class="mensagem" id="mensagemLogin"></p>
+      </form>
+      <small>Login de demonstração: organizador / Natal2026!</small>
+    </div>
+  </div>
+
+  <!-- ================= JANELA DO PAINEL ================= -->
+  <div class="fundo-modal" id="modalPainel">
+    <div class="modal">
+      <button class="fechar" onclick="fecharModal('modalPainel')">×</button>
+      <h2>Cadastros de voluntários</h2>
+      <p id="totalCadastros"></p>
+      <div id="listaVoluntarios"></div>
+      <button class="botao botao-borda botao-largo" onclick="fecharModal('modalPainel')">Sair</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
